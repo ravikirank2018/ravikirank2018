@@ -83,22 +83,10 @@ ServiceNow Certified Application Developer (CAD)
 Google Hackathon AI Challenge: Top 100 teams
 Final-year project expo: 3rd prize among 250+ teams
 Campus Ambassador: Conducted workshops for 500+ students
-📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ravikirank2018&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravikirank2018&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages"/>
-</p>
-<p align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=ravikirank2018&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ravikirank2018&theme=tokyo-night&hide_border=true" alt="GitHub activity graph"/>
-</p>
-🤝 Let's Connect
+</p><p align="center">
+  <a href="https://github.com/ravikirank2018?tab=repositories">Explore all my repositories</a>
+</p>🤝 Let's Connect
 <p align="center">
   <a href="https://linkedin.com/in/ravikiran-k-54940125b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
   <a href="mailto:ravikirank2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-<p align="center">
-  <i>Keep learning. Keep building. Keep improving.</i>
-</p>
+</p><p align="center"><i>Keep learning. Keep building. Keep improving.</i></p>
