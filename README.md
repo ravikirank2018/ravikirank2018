@@ -33,16 +33,16 @@
 
 > *Building practical digital experiences by connecting intelligent systems, APIs, and thoughtful design.*
 
-- 🎓 **Education:** B.Tech in Computer Science and Engineering — GITAM, Bengaluru
-- 🤖 **AI & Generative AI:** RAG applications, LLM integration, semantic search, and AI-powered workflows
-- 💻 **Development:** REST APIs, backend integration, web applications, and database-driven systems
-- ⚙️ **Enterprise Platforms:** ServiceNow application development and workflow automation
-- 🏆 **Recognition:** Google Hackathon AI Challenge — Top 100 teams
+- **Education:** B.Tech in Computer Science and Engineering — GITAM, Bengaluru
+- **AI & Generative AI:** RAG applications, LLM integration, semantic search, and AI-powered workflows
+- **Development:** REST APIs, backend integration, web applications, and database-driven systems
+- **Enterprise Platforms:** ServiceNow application development and workflow automation
+- **Recognition:** Google Hackathon AI Challenge — Top 100 teams
 - 🥉 **Project Expo:** 3rd prize among 250+ teams
 
 ---
 
-## 💎 Programming Languages & Tech Stack
+##  Programming Languages & Tech Stack
 
 <div align="center">
   <a href="https://www.java.com/"><img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/></a>
@@ -64,12 +64,12 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Nexus RAG</h3>
+      <h3>Nexus RAG</h3>
       <p>An AI knowledge assistant concept using retrieval and context-aware generation to help answer questions over knowledge sources.</p>
       <p><strong>Stack:</strong> LangChain · Pinecone · Gemini · FastAPI · TypeScript</p>
       <a href="https://github.com/ravikirank2018/nexus-rag">
@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🩺 HEART-2-CARE</h3>
+      <h3>HEART-2-CARE</h3>
       <p>A healthcare-focused Python project exploring software and AI-supported health workflows.</p>
       <p><strong>Focus:</strong> Python · AI / ML</p>
       <a href="https://github.com/ravikirank2018/HEART-2-CARE">
@@ -105,7 +105,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔬 Semantic Event Detection</h3>
+      <h3>Semantic Event Detection</h3>
       <p>A Python project exploring semantic event detection and optimization.</p>
       <p><strong>Focus:</strong> Python · Machine Learning</p>
       <a href="https://github.com/ravikirank2018/Semantic-Event-Detection-with-Optimized">
