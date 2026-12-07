@@ -26,10 +26,6 @@
 <br/>
 
 <!-- 3D Isometric Contribution Landscape (Generated via GitHub Actions) -->
-<div align="center">
-  <h2>🧊 3D Contribution Landscape</h2>
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
-</div>
 
 ---
 
@@ -146,21 +142,7 @@
 - **Final-Year Project Expo:** 3rd prize among 250+ teams
 - **Campus Ambassador:** Conducted workshops for 500+ students
 
-<div align="center">
-  <br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=ravikirank2018&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies"/>
-</div>
-
 ---
-
-## 📈 GitHub Contribution Streak & Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ravikirank2018&theme=tokyonight&hide_border=true&background=0D1117&ring=06B6D4&fire=8B5CF6&currStreakLabel=06B6D4" alt="GitHub contribution streak"/>
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravikirank2018&bg_color=0d1117&color=06b6d4&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph"/>
-</div>
-
 ---
 
 <div align="center">
